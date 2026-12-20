@@ -1,4 +1,8 @@
-.DS_Store
+﻿.DS_Store
 Thumbs.db
 *.tmp
 *.bak
+*.log
+_test
+_pages_body.json
+publish.sh
